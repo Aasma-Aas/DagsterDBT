@@ -1,0 +1,6 @@
+locations:
+- build:
+    directory: ./DagsterDBT
+  code_source:
+    module_name: DagsterDBT.definitions
+  location_name: DagsterDBT
